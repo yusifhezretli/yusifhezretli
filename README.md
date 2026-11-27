@@ -1,4 +1,4 @@
-[![MasterHead](https://i.pinimg.com/originals/bc/64/ec/bc64eca2ac244d7886d5da39ebcf13a7.gif)
+![MasterHead](https://i.pinimg.com/originals/bc/64/ec/bc64eca2ac244d7886d5da39ebcf13a7.gif)
 <h2 align="center">Hi👋, I'm Yusif Həzrətli</h2>
 
 
